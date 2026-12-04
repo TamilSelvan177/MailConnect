@@ -19,7 +19,7 @@ MailConnect is a simple email-sending web application built using Python and Str
 
 1. Clone the repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/TamilSelvan177/MailConnect.git
    ```
 
 2. Navigate to the project directory:
