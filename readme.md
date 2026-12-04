@@ -42,5 +42,3 @@ MailConnect is a simple email-sending web application built using Python and Str
 ## Security
 Email credentials are stored in environment variables and should never be committed to GitHub.
 
-## Author
-Your Name
